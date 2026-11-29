@@ -8,8 +8,8 @@ class StudioKit < Formula
   desc "Local songs, 3D layouts, anime paintings and looping videos on Apple Silicon"
   homepage "https://github.com/YuLiangGoh/studio-toolkit"
   url "https://github.com/YuLiangGoh/studio-toolkit.git",
-      tag:      "v0.14.8",
-      revision: "28f571ecc00d3199e1ffd8235a40d8f3cce1ea4b"
+      tag:      "v0.15.0",
+      revision: "de388e331666ed6fb0a23c0357796c07bb345d84"
   license "MIT"
   head "https://github.com/YuLiangGoh/studio-toolkit.git", branch: "main"
 
